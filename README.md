@@ -12,6 +12,8 @@ A free beta mastering plugin for Logic Pro on macOS, by Palayblay &middot; P Vis
   <a href="https://pvisionlab.com/#reviews">Read reviews</a>
 </p>
 
+<p align="center"><b>Latest: v0.9.10 (free beta)</b> &middot; protected release build &middot; <a href="https://github.com/palayblay/PALAY-MIMIC/releases/latest">release notes</a></p>
+
 ---
 
 ## What it does
@@ -45,7 +47,13 @@ MIMIC is still learning. So far only **Afrobeats & Highlife** has been trained o
 - **System:** macOS (Apple silicon and Intel). Audio Unit, VST3 and Standalone. Built for Logic Pro.
 - **Needs:** your own EQ, compressor and limiter plugins.
 
-Only download MIMIC from pvisionlab.com. The site shows the installer's SHA-256 fingerprint so you can check your copy.
+Only download MIMIC from pvisionlab.com. To check your copy, run `shasum -a 256 ~/Downloads/"PALAY MIMIC 0.9.10.zip"` in Terminal; it must print:
+
+`0663845ee7c292e921dae276ddae90649022e024503907203284ef21e9da93bf`
+
+## Support the project
+
+MIMIC is free during the beta. If it saves you time, you can give **$1 to $10** (paid in Ghana cedis by card, Mobile Money, Apple Pay or Google Pay) at [pvisionlab.com/#support](https://pvisionlab.com/#support). It helps train more genres and build the next plugins.
 
 ## Feedback
 
@@ -55,7 +63,15 @@ Only download MIMIC from pvisionlab.com. The site shows the installer's SHA-256 
 
 ## About
 
+<img src="images/palayblay.jpg" alt="Edward Agyaful (Palayblay)" width="180" align="left" style="margin-right:16px">
+
 Made by **Edward Agyaful (Palayblay)**, an artist from Ghana, at **P Vision Lab**: plugins for music and video that do the slow, technical work so you can finish faster.
+
+*"I created PALAY MIMIC to help people work faster. MIMIC does the heavy lifting with the plugins you already trust, and you stay in control of every choice."*
+
+[pvisionlab.com](https://pvisionlab.com) &middot; palayblaymusic@gmail.com
+
+<br clear="left">
 
 ---
 
