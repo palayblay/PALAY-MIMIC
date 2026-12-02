@@ -4,7 +4,7 @@
 
 <h1 align="center">PALAY MIMIC</h1>
 <p align="center"><b>Master your song with the plugins you already own.</b><br>
-A free beta mastering plugin for Logic Pro on macOS, by Palayblay &middot; P Vision Lab</p>
+A free mastering plugin for Logic Pro, Cubase, FL Studio, LUNA, Pro Tools and Final Cut Pro on macOS, by Palayblay &middot; P Vision Lab</p>
 
 <p align="center">
   <a href="https://pvisionlab.com/#download"><b>&#11015; Download free from pvisionlab.com</b></a> &nbsp;&middot;&nbsp;
@@ -12,7 +12,7 @@ A free beta mastering plugin for Logic Pro on macOS, by Palayblay &middot; P Vis
   <a href="https://pvisionlab.com/#reviews">Read reviews</a>
 </p>
 
-<p align="center"><b>Latest: v0.9.10 (free beta)</b> &middot; protected release build &middot; <a href="https://github.com/palayblay/PALAY-MIMIC/releases/latest">release notes</a></p>
+<p align="center"><b>Latest: v1.0.0</b> &middot; now works in six DAWs &middot; <a href="https://github.com/palayblay/PALAY-MIMIC/releases/latest">release notes</a></p>
 
 ---
 
@@ -25,7 +25,7 @@ PALAY MIMIC listens to your mix, builds a mastering chain from **your own** FabF
 - **Nothing is guessed.** Every value is read back from the plugin and checked by measuring the audio.
 - **Fair comparisons.** ORIGINAL / MASTER / REFERENCE at the same loudness, plus A/B between two masters.
 - **Safe peaks.** True-peak limiting keeps the master under &minus;1 dBTP.
-- **Export to DAW.** The finished chain moves onto Logic's Stereo Out with all its settings.
+- **Export to DAW.** The finished chain moves onto your DAW's own master inserts with all its settings.
 
 The AI recommends. You decide.
 
@@ -37,23 +37,36 @@ The AI recommends. You decide.
 | **Chain** | **Export to DAW** |
 | ![CHAIN page: your plugins and the mastering style](images/chain.jpg) | ![MIMIC handed off after export to Logic](images/handoff.jpg) |
 
-## Beta note
+## Works in
+
+| App | Load MIMIC as | Put it on | Export to DAW gives you |
+|---|---|---|---|
+| Logic Pro | Audio Unit | Stereo Out | One channel strip setting: every plugin in one click |
+| Cubase | VST3 | Stereo Out | A VST3 preset in every plugin |
+| FL Studio | VST3 (or AU) | Master mixer track | A VST3 preset in every plugin |
+| LUNA | Audio Unit | Mix bus | An Audio Unit preset in every plugin |
+| Pro Tools | Inside a VST3 / AU wrapper plugin | The master fader's inserts | A preset in every plugin, in the same wrapper |
+| Final Cut Pro | Audio Unit (Effects › Audio) | A compound clip of your whole mix | An Audio Unit preset in every plugin |
+
+Tested in Logic Pro, Cubase, FL Studio, LUNA and Pro Tools. MIMIC isn't AAX yet, so Pro Tools needs a wrapper plugin.
+
+## Still learning
 
 MIMIC is still learning. So far only **Afrobeats & Highlife** has been trained on real songs. The other genres are starting points until they're trained, so for the best results right now, load a reference track of a song you like. Your reviews help decide which genre gets trained next.
 
 ## Get it
 
-- **Download:** [pvisionlab.com](https://pvisionlab.com/#download), free during the beta. Register for update emails or download as a guest.
-- **System:** macOS (Apple silicon and Intel). Audio Unit, VST3 and Standalone. Built for Logic Pro.
+- **Download:** [pvisionlab.com](https://pvisionlab.com/#download), free. Register for update emails or download as a guest.
+- **System:** macOS (Apple silicon and Intel). Audio Unit, VST3 and Standalone. Logic Pro, Cubase, FL Studio, LUNA, Pro Tools and Final Cut Pro.
 - **Needs:** your own EQ, compressor and limiter plugins.
 
-Only download MIMIC from pvisionlab.com. To check your copy, run `shasum -a 256 ~/Downloads/"PALAY MIMIC 0.9.10.zip"` in Terminal; it must print:
+Only download MIMIC from pvisionlab.com. To check your copy, run `shasum -a 256 ~/Downloads/"PALAY MIMIC 1.0.0.zip"` in Terminal; it must print:
 
-`0663845ee7c292e921dae276ddae90649022e024503907203284ef21e9da93bf`
+`2d23927a49ab43fbb7cbbf5eaebecd71cb2ee9d251e0bc513286872733ab6bd2`
 
 ## Support the project
 
-MIMIC is free during the beta. If it saves you time, you can give **$1 to $10** (paid in Ghana cedis by card, Mobile Money, Apple Pay or Google Pay) at [pvisionlab.com/#support](https://pvisionlab.com/#support). It helps train more genres and build the next plugins.
+MIMIC is free. If it saves you time, you can give **$1 to $10** (paid in Ghana cedis by card, Mobile Money, Apple Pay or Google Pay) at [pvisionlab.com/#support](https://pvisionlab.com/#support). It helps train more genres and build the next plugins.
 
 ## Feedback
 
