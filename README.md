@@ -63,7 +63,7 @@ MIMIC is still learning. So far only **Afrobeats & Highlife** has been trained o
 - **Updates:** every time MIMIC opens, it checks pvisionlab.com and shows a small bar when a new version is ready.
 - **Needs:** your own EQ, compressor and limiter plugins.
 
-Only download MIMIC from pvisionlab.com or this page's [Releases](https://github.com/palayblay/PALAY-MIMIC/releases/latest). To check your copy:
+Only download MIMIC from pvisionlab.com or this page's [Releases](https://github.com/palayblay/PALAY-MIMIC/releases/latest). To check your copy (files downloaded from GitHub Releases are named `PALAY.MIMIC.1.0.2.zip` and `PALAY.MIMIC.1.0.2.Windows.zip`; use those names in the commands):
 
 - **Mac** (Terminal): `shasum -a 256 ~/Downloads/"PALAY MIMIC 1.0.2.zip"` must print `cc5f1009d34f55a57c1243ca71bf788f0cd2f27a4ade9bac57fb005d9d34090e`
 - **Windows** (PowerShell): `Get-FileHash "$HOME\Downloads\PALAY MIMIC 1.0.2 Windows.zip"` must show `36755E5BE26768F44695C40599A94AE3A068C063F7DCAA4D921EB58EA6E3FD27`
