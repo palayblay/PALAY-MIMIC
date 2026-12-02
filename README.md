@@ -4,7 +4,7 @@
 
 <h1 align="center">PALAY MIMIC</h1>
 <p align="center"><b>Master your song with the plugins you already own.</b><br>
-A free mastering plugin for Logic Pro, Cubase, FL Studio, LUNA, Pro Tools and Final Cut Pro on macOS, by Palayblay &middot; P Vision Lab</p>
+A free mastering plugin for Logic Pro, Cubase, FL Studio, LUNA and Pro Tools on macOS, and VST3 apps on Windows, by Palayblay &middot; P Vision Lab</p>
 
 <p align="center">
   <a href="https://pvisionlab.com/#download"><b>&#11015; Download free from pvisionlab.com</b></a> &nbsp;&middot;&nbsp;
@@ -12,7 +12,7 @@ A free mastering plugin for Logic Pro, Cubase, FL Studio, LUNA, Pro Tools and Fi
   <a href="https://pvisionlab.com/#reviews">Read reviews</a>
 </p>
 
-<p align="center"><b>Latest: v1.0.0</b> &middot; now works in six DAWs &middot; <a href="https://github.com/palayblay/PALAY-MIMIC/releases/latest">release notes</a></p>
+<p align="center"><b>Latest: v1.0.2</b> &middot; macOS and Windows &middot; update notices every time it opens &middot; <a href="https://github.com/palayblay/PALAY-MIMIC/releases/latest">release notes</a></p>
 
 ---
 
@@ -46,9 +46,10 @@ The AI recommends. You decide.
 | FL Studio | VST3 (or AU) | Master mixer track | A VST3 preset in every plugin |
 | LUNA | Audio Unit | Mix bus | An Audio Unit preset in every plugin |
 | Pro Tools | Inside a VST3 / AU wrapper plugin | The master fader's inserts | A preset in every plugin, in the same wrapper |
-| Final Cut Pro | Audio Unit (Effects › Audio) | A compound clip of your whole mix | An Audio Unit preset in every plugin |
 
-Tested in Logic Pro, Cubase, FL Studio, LUNA and Pro Tools. MIMIC isn't AAX yet, so Pro Tools needs a wrapper plugin.
+Tested in Logic Pro, Cubase, FL Studio, LUNA and Pro Tools on macOS. MIMIC isn't AAX yet, so Pro Tools needs a wrapper plugin.
+
+**On Windows (new):** MIMIC is a VST3 (plus a standalone app) for Cubase, FL Studio, Studio One, Ableton Live, Reaper and other VST3 apps.
 
 ## Still learning
 
@@ -57,12 +58,15 @@ MIMIC is still learning. So far only **Afrobeats & Highlife** has been trained o
 ## Get it
 
 - **Download:** [pvisionlab.com](https://pvisionlab.com/#download), free. Register for update emails or download as a guest.
-- **System:** macOS (Apple silicon and Intel). Audio Unit, VST3 and Standalone. Logic Pro, Cubase, FL Studio, LUNA, Pro Tools and Final Cut Pro.
+- **macOS:** Apple silicon and Intel. Audio Unit, VST3 and Standalone. Logic Pro, Cubase, FL Studio, LUNA and Pro Tools.
+- **Windows (new):** Windows 10 or 11. VST3 and Standalone. The installer isn't code-signed yet: if Windows says "Windows protected your PC", click **More info › Run anyway**.
+- **Updates:** every time MIMIC opens, it checks pvisionlab.com and shows a small bar when a new version is ready.
 - **Needs:** your own EQ, compressor and limiter plugins.
 
-Only download MIMIC from pvisionlab.com. To check your copy, run `shasum -a 256 ~/Downloads/"PALAY MIMIC 1.0.0.zip"` in Terminal; it must print:
+Only download MIMIC from pvisionlab.com or this page's [Releases](https://github.com/palayblay/PALAY-MIMIC/releases/latest). To check your copy:
 
-`2d23927a49ab43fbb7cbbf5eaebecd71cb2ee9d251e0bc513286872733ab6bd2`
+- **Mac** (Terminal): `shasum -a 256 ~/Downloads/"PALAY MIMIC 1.0.2.zip"` must print `cc5f1009d34f55a57c1243ca71bf788f0cd2f27a4ade9bac57fb005d9d34090e`
+- **Windows** (PowerShell): `Get-FileHash "$HOME\Downloads\PALAY MIMIC 1.0.2 Windows.zip"` must show `36755E5BE26768F44695C40599A94AE3A068C063F7DCAA4D921EB58EA6E3FD27`
 
 ## Support the project
 
