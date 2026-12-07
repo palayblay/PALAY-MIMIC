@@ -49,7 +49,7 @@ The AI recommends. You decide.
 
 Tested in Logic Pro, Cubase, FL Studio, LUNA and Pro Tools on macOS. MIMIC isn't AAX yet, so Pro Tools needs a wrapper plugin.
 
-**On Windows (new):** MIMIC is a VST3 (plus a standalone app) for Cubase, FL Studio, Studio One, Ableton Live, Reaper and other VST3 apps.
+**On Windows (new):** MIMIC is a VST3 for Cubase, FL Studio, Studio One, Ableton Live, Reaper and other VST3 apps.
 
 ## Still learning
 
@@ -58,15 +58,15 @@ MIMIC is still learning. So far only **Afrobeats & Highlife** has been trained o
 ## Get it
 
 - **Download:** [pvisionlab.com](https://pvisionlab.com/#download), free. Register for update emails or download as a guest.
-- **macOS:** Apple silicon and Intel. Audio Unit, VST3 and Standalone. Logic Pro, Cubase, FL Studio, LUNA and Pro Tools.
-- **Windows (new):** Windows 10 or 11. VST3 and Standalone. The installer isn't code-signed yet: if Windows says "Windows protected your PC", click **More info › Run anyway**.
+- **macOS:** Apple silicon and Intel. Audio Unit and VST3. Logic Pro, Cubase, FL Studio, LUNA and Pro Tools.
+- **Windows (new):** Windows 10 or 11. VST3. The installer isn't code-signed yet: if Windows says "Windows protected your PC", click **More info › Run anyway**.
 - **Updates:** every time MIMIC opens, it checks pvisionlab.com and shows a small bar when a new version is ready.
 - **Needs:** your own EQ, compressor and limiter plugins.
 
 Only download MIMIC from pvisionlab.com or this page's [Releases](https://github.com/palayblay/PALAY-MIMIC/releases/latest). To check your copy (files downloaded from GitHub Releases are named `PALAY.MIMIC.1.0.2.zip` and `PALAY.MIMIC.1.0.2.Windows.zip`; use those names in the commands):
 
 - **Mac** (Terminal): `shasum -a 256 ~/Downloads/"PALAY MIMIC 1.0.2.zip"` must print `cc5f1009d34f55a57c1243ca71bf788f0cd2f27a4ade9bac57fb005d9d34090e`
-- **Windows** (PowerShell): `Get-FileHash "$HOME\Downloads\PALAY MIMIC 1.0.2 Windows.zip"` must show `36755E5BE26768F44695C40599A94AE3A068C063F7DCAA4D921EB58EA6E3FD27`
+- **Windows** (PowerShell): `Get-FileHash "$HOME\Downloads\PALAY MIMIC 1.0.2 Windows.zip"` must show `C68BE44CAD20EBFF1DAD6EAB9EDEEBC8B31B0B83888CA1DE7DB265DDB56F6C9B`
 
 ## Support the project
 
