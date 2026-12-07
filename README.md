@@ -57,7 +57,7 @@ MIMIC is still learning. So far only **Afrobeats & Highlife** has been trained o
 
 ## Get it
 
-- **Download:** [pvisionlab.com](https://pvisionlab.com/#download), free. Register for update emails or download as a guest.
+- **Download:** [pvisionlab.com](https://pvisionlab.com/#download), free. Register with your name and email to download.
 - **macOS:** Apple silicon and Intel. Audio Unit and VST3. Logic Pro, Cubase, FL Studio, LUNA and Pro Tools.
 - **Windows (new):** Windows 10 or 11. VST3. The installer isn't code-signed yet: if Windows says "Windows protected your PC", click **More info › Run anyway**.
 - **Updates:** every time MIMIC opens, it checks pvisionlab.com and shows a small bar when a new version is ready.
